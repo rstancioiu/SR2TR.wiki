@@ -8,7 +8,7 @@ Take the most recent version (at the time of the creation of the page clang-form
 
 Create a `.clang-format` file at the root of the repository.
 
-Create a file called "pre-commit" inside ".git/hooks" folder. This script as shown in the example "pre-commit.sample", this script will be called before writing the commit message, so we can safely modify it to format the files that we want. The content of the file should do the following:
+Create a file called "pre-commit" inside ".git/hooks" folder. This script, as shown in the example "pre-commit.sample", will be called before writing the commit message, so we can safely modify it to format the files that we want. The content of the file should do the following:
 ```
 #!/bin/sh
 
