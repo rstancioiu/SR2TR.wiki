@@ -1,4 +1,4 @@
-# Setup Clang Format
+# Setup pre-commit hook to format C++ code with clang-format
 
 Check the version of Clang Format that it is already in cache:
 `sudo apt-cache search clang-format`.
